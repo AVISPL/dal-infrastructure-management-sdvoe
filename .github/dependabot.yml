@@ -24,6 +24,6 @@ updates:
       - nexus_vnocsymphony_com
     schedule:
       interval: "daily"
-    open-pull-requests-limit: 20
+    open-pull-requests-limit: 0
     target-branch: "develop"
 # AUTO DUMMY CHANGE 2609280518
